@@ -105,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0725-split-linked-list-in-parts](https://github.com/rishabhch1/leetcode/tree/master/0725-split-linked-list-in-parts) |
 | [0817-linked-list-components](https://github.com/rishabhch1/leetcode/tree/master/0817-linked-list-components) |
 | [0876-middle-of-the-linked-list](https://github.com/rishabhch1/leetcode/tree/master/0876-middle-of-the-linked-list) |
+| [1367-linked-list-in-binary-tree](https://github.com/rishabhch1/leetcode/tree/master/1367-linked-list-in-binary-tree) |
 ## Recursion
 |  |
 | ------- |
@@ -164,14 +165,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/rishabhch1/leetcode/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [1367-linked-list-in-binary-tree](https://github.com/rishabhch1/leetcode/tree/master/1367-linked-list-in-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/rishabhch1/leetcode/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [1367-linked-list-in-binary-tree](https://github.com/rishabhch1/leetcode/tree/master/1367-linked-list-in-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/rishabhch1/leetcode/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [1367-linked-list-in-binary-tree](https://github.com/rishabhch1/leetcode/tree/master/1367-linked-list-in-binary-tree) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
