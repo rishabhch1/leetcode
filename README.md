@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/rishabhch1/leetcode/tree/master/0011-container-with-most-water) |
 | [0048-rotate-image](https://github.com/rishabhch1/leetcode/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/rishabhch1/leetcode/tree/master/0049-group-anagrams) |
+| [0704-binary-search](https://github.com/rishabhch1/leetcode/tree/master/0704-binary-search) |
 | [0817-linked-list-components](https://github.com/rishabhch1/leetcode/tree/master/0817-linked-list-components) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/rishabhch1/leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/rishabhch1/leetcode/tree/master/2798-number-of-employees-who-met-the-target) |
@@ -211,4 +212,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/rishabhch1/leetcode/tree/master/0672-bulb-switcher-ii) |
+## Binary Search
+|  |
+| ------- |
+| [0704-binary-search](https://github.com/rishabhch1/leetcode/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
